@@ -13,4 +13,10 @@ Exemplo: jstuto
 -terceiro passo: crie um arquivo HTML (index.html)
 
 
+-quarto passo: digite o comando HTML 5 e modifique o idioma para pt-br
+
+
+-quinto passo: 
+
+
 
